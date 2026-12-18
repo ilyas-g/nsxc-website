@@ -12,7 +12,7 @@
                             <Game  :imgSrc=sf6 support="PC" format="Solo" description="Street Fighter 6 logo" :linkBtn="localePath('/mindset/rules#sf6rules')" />
                             <Game  :imgSrc=t8 support="Playstation 5" format="Solo" description="Tekken 8 logo" :linkBtn="localePath('/mindset/rules#t8rules')" />
                             <Game  :imgSrc=ggst :protour="arcc" support="Playstation 4 Pro" format="Solo" description="Guilty Gear Strive logo" :linkBtn="localePath('/mindset/rules#ggstrules')"/>
-                            <Game  :imgSrc=gbvsr support="Playstation 4 Pro" format="Solo" description="Granblue Fantasy Versus: Rising logo" :linkBtn="localePath('/mindset/rules#gbvsrrules')" />
+                            <Game  :imgSrc=gbvsr :protour="gbvsrworldtour" support="Playstation 4 Pro" format="Solo" description="Granblue Fantasy Versus: Rising logo" :linkBtn="localePath('/mindset/rules#gbvsrrules')" />
                             <Game  :imgSrc=xko :protour="xko_challenger" classWT="firstImpact" support="PC" :format=xkoMixte description="2XKO logo" :linkBtn="localePath('/mindset/rules#2xko1v1rules')" />
                             <Game group=true :imgSrc=xko classWT="firstImpact" support="PC" format="Duo" description="2XKO logo" :linkBtn="localePath('/mindset/rules#2xko1v1rules')" />
                             <Game  :imgSrc=marveltokon support="Playstation 5" format="Solo" description="Marvel Tokon logo" :linkBtn="localePath('/mindset/rules#marveltokon')"/>
@@ -38,6 +38,7 @@ import gbvsr from '~/public/img/games_logos/gbvsr.webp'
 import marveltokon from '~/public/img/games_logos/marveltokon.webp'
 import avatar from '~/public/img/games_logos/avatar.webp'
 import arcc from '~/public/img/arcworldtour2026-2027.webp'
+import gbvsrworldtour from '~/public/img/gbvsrWorldTour2026.webp'
 import xko_firstImpact from '~/public/img/2XKO_FirstImpactLogo_DarkBG.png'
 import ggxrdrev2 from '~/public/img/games_logos/GGXRD-R2.webp'
 import ffcotw from '~/public/img/games_logos/ffcotw.webp'

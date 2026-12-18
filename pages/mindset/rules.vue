@@ -166,7 +166,7 @@
         <div class="gameSection">
           <div>
             <img :src="gbvsr" alt="Granblue Fantasy Versus: Rising Logo" />
-            <!-- <img :src="arcc" alt="Arc World Tour 2026-2027" /> -->
+            <img :src="gbvsrworldtour" alt="Granblue Fantasy Versus: Rising World Tour 2026" />
           </div>
           <div>
             <h3 id="gbvsrrules">Granblue Fantasy Versus: Rising</h3>
@@ -385,6 +385,7 @@ import ggst from '~/public/img/games_logos/ggst.webp'
 import gbvsr from '~/public/img/games_logos/gbvsr.webp'
 import avatar from '~/public/img/games_logos/avatar.webp'
 import arcc from '~/public/img/arcworldtour2026-2027.webp'
+import gbvsrworldtour from '~/public/img/gbvsrWorldTour2026.webp'
 import xko_firstImpact from '~/public/img/2XKO_FirstImpactLogo_DarkBG.png'
 import marveltokon from '~/public/img/games_logos/marveltokon.webp'
 import xko_challenger from '~/public/img/2XKO_CHALLENGER_LOGO_DARKBACKGROUND.png'
